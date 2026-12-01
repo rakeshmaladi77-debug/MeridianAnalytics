@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Analytics",
+  "description": "Centralized multi-channel digital marketing analytics dashboard for cross-channel attribution, paid acquisition diagnostics, organic performance, automated pacing alerts, and AI-powered insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
